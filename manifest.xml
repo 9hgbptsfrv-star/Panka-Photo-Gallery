@@ -1,0 +1,15 @@
+
+<?xml version="1.0"?>
+<manifest xmlns="http://www.garmin.com/xml/connectiq"
+          version="3">
+    <application
+        id="PankaPhotoGallery"
+        type="watch-app"
+        name="Panka Photo Gallery"
+        entry="PankaPhotoGalleryApp"
+        minApiLevel="3.2.0">
+        <products>
+            <product id="venu_sq2"/>
+        </products>
+    </application>
+</manifest>
